@@ -29,5 +29,5 @@ Pod::Spec.new do |s|
   s.dependency 'RxAlamofire', '6.1.1'
   s.dependency 'SwiftKeychainWrapper'
   s.dependency 'PromiseKit', '8.1.1'
-  s.dependency 'Sentry', '8.36.0'
+  s.dependency 'Sentry', '8.46.0'
 end
